@@ -1,14 +1,15 @@
-<h1>OpenSim Quick Map v0.1</h1>
+<h1>OpenSim Quick Map v0.2</h1>
 Welcome to the OpenSim Quick Map wiki!
 <h2>Demo</h2>
 
-![OpenSim Quick Map v0.1](https://github.com/djphil/osquickmap/blob/master/img/osquickmap-screenshot-01.png?raw=true)
+![OpenSim Quick Map v0.2](https://github.com/djphil/osquickmap/blob/master/img/osquickmap-screenshot-01.png?raw=true)
 
-![OpenSim Quick Map v0.1](https://github.com/djphil/osquickmap/blob/master/img/osquickmap-screenshot-02.png?raw=true)
+![OpenSim Quick Map v0.2](https://github.com/djphil/osquickmap/blob/master/img/osquickmap-screenshot-02.png?raw=true)
 
-![OpenSim Quick Map v0.1](https://github.com/djphil/osquickmap/blob/master/img/osquickmap-screenshot-03.png?raw=true)
+![OpenSim Quick Map v0.2](https://github.com/djphil/osquickmap/blob/master/img/osquickmap-screenshot-03.png?raw=true)
 
 <h2>Features</h2>
+Internationalisation<br />
 More coming ...
 
 <h2>Requierment</h2>
