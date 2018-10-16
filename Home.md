@@ -9,7 +9,7 @@ Welcome to the OpenSim Quick Map wiki!
 ![OpenSim Quick Map v0.2](https://github.com/djphil/osquickmap/blob/master/img/osquickmap-screenshot-03.png?raw=true)
 
 <h2>Features</h2>
-Internationalisation<br />
+* Internationalisation<br />
 More coming ...
 
 <h2>Requierment</h2>
